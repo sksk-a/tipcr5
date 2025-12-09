@@ -1,0 +1,24 @@
+{
+  "name": "event-feed",
+  "version": "1.0.0",
+  "description": "Контрольная работа 5, #33 Лента событий",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "express",
+    "events",
+    "api"
+  ],
+  "author": "Тимур С.",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.0",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}

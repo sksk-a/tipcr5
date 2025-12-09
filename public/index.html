@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <title>Лента событий</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>Лента событий</h1>
+
+        <section class="filters">
+            <h2>Фильтр</h2>
+            <form id="filterForm">
+                <input type="text" id="searchInput" placeholder="Поиск по названию/описанию" />
+                <select id="typeSelect">
+                    <option value="">Все типы</option>
+                    <option value="study">Учёба</option>
+                    <option value="work">Работа</option>
+                    <option value="personal">Личное</option>
+                </select>
+                <label>
+                    <input type="checkbox" id="importantOnly" />
+                    Только важные
+                </label>
+                <button type="submit">Применить</button>
+            </form>
+        </section>
+
+        <section class="add-event">
+            <h2>Добавить событие</h2>
+            <form id="addForm">
+                <input type="text" id="titleInput" placeholder="Заголовок" required />
+                <textarea id="descriptionInput" placeholder="Описание" required></textarea>
+                <select id="typeInput">
+                    <option value="personal">Личное</option>
+                    <option value="study">Учёба</option>
+                    <option value="work">Работа</option>
+                </select>
+                <label>
+                    Дата и время:
+                    <input type="datetime-local" id="dateInput" />
+                </label>
+                <label>
+                    <input type="checkbox" id="importantInput" />
+                    Важно
+                </label>
+                <button type="submit">Создать</button>
+            </form>
+            <p id="formError" class="error"></p>
+        </section>
+
+        <section class="events">
+            <h2>События</h2>
+            <div id="eventsList"></div>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
